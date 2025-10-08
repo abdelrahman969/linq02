@@ -1,0 +1,14 @@
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.AssemblyInfoInputs.cache
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.AssemblyInfo.cs
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.csproj.CoreCompileInputs.cache
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\bin\Debug\net9.0\LNq02.exe
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\bin\Debug\net9.0\LNq02.deps.json
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\bin\Debug\net9.0\LNq02.runtimeconfig.json
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\bin\Debug\net9.0\LNq02.dll
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\bin\Debug\net9.0\LNq02.pdb
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.dll
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\refint\LNq02.dll
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.pdb
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\LNq02.genruntimeconfig.cache
+C:\Users\abody\OneDrive\Desktop\LNq02\LNq02\obj\Debug\net9.0\ref\LNq02.dll
